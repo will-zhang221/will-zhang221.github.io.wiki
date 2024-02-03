@@ -1,5 +1,5 @@
 # Topic Title
-![](url for an image about your topic)
+![https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.esri.com%2Fen-us%2Fwhat-is-gis%2Foverview&psig=AOvVaw3udBTuotysmFKIFP4TbnQC&ust=1707015906157000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCMjO4PeXjoQDFQAAAAAdAAAAABAD](url for an image about your topic)
 
 A short description / abstract of the topic you choose. For the text here and below, feel free to use **bold** and *italic* fonts, [linked texts](url),  ![images](url), or any other element you think would be helpful for your audience to understand the topic.
 
